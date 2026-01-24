@@ -1,0 +1,7 @@
+Flask==3.0.2
+playwright==1.42.0
+pytest==9.0.2
+requests==2.31.0
+langgraph==0.0.42
+langchain==0.1.9
+pytest-playwright==0.3.4
